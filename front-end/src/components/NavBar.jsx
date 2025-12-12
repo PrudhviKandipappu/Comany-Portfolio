@@ -25,17 +25,17 @@ const NavBar = ({ isScrolled }) => {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <a href="#about" className={`font-medium transition-colors ${
+            <a href="#who-we-are" className={`font-medium transition-colors ${
               isScrolled ? 'text-gray-600 hover:text-purple-600' : 'text-white/90 hover:text-white'
             }`}>
               About
             </a>
-            <a href="#services" className={`font-medium transition-colors ${
+            <a href="#portfolio" className={`font-medium transition-colors ${
               isScrolled ? 'text-gray-600 hover:text-purple-600' : 'text-white/90 hover:text-white'
             }`}>
               Services
             </a>
-            <a href="#why-us" className={`font-medium transition-colors ${
+            <a href="#what-we-do" className={`font-medium transition-colors ${
               isScrolled ? 'text-gray-600 hover:text-purple-600' : 'text-white/90 hover:text-white'
             }`}>
               Why Choose Us
@@ -45,7 +45,7 @@ const NavBar = ({ isScrolled }) => {
           {/* Desktop CTA */}
           <div className="hidden md:block">
             <a
-              href="#get-started"
+              href="#contact"
               className={`px-6 py-2 rounded-lg font-semibold transition-colors inline-flex items-center space-x-1 ${
                 isScrolled ? 'bg-emerald-500 text-white hover:bg-emerald-600' : 'bg-white/20 text-white hover:bg-white/30 backdrop-blur-sm'
               }`}
@@ -88,7 +88,7 @@ const NavBar = ({ isScrolled }) => {
             }`}>
               About
             </a>
-            <a href="#services" className={`block py-2 transition-colors ${
+            <a href="#portfolio" className={`block py-2 transition-colors ${
               isScrolled ? 'text-gray-600 hover:text-purple-600' : 'text-white hover:text-white/90'
             }`}>
               Services

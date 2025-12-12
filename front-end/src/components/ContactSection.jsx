@@ -19,16 +19,46 @@ const ContactSection = () => {
     }
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Handle form submission logic here
-    console.log('Form submitted:', formData);
+
+    try {
+      const response = await fetch("http://localhost:8085/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(formData)
+      });
+
+      if (!response.ok) {
+        throw new Error("Form submission failed");
+      }
+
+      alert("Your inquiry has been submitted successfully!");
+
+      // Reset form
+      setFormData({
+        fullName: '',
+        email: '',
+        phone: '',
+        company: '',
+        service: '',
+        projectDetails: ''
+      });
+      setCharCount(0);
+
+    } catch (error) {
+      console.error("Error submitting form:", error);
+      alert("Something went wrong. Please try again.");
+    }
   };
 
   return (
-    <div className="bg-white py-16 px-4 sm:px-6 lg:px-8">
+    <div className="bg-white py-16 px-4 sm:px-6 lg:px-8" id="contact">
       <div className="max-w-6xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
           {/* Left: Contact Form */}
           <div className="bg-blue-50 rounded-3xl p-8 space-y-6">
             <div>
@@ -37,7 +67,9 @@ const ContactSection = () => {
                 Ready to transform your business? Let's discuss your project and explore how we can help you achieve your goals.
               </p>
             </div>
+
             <form onSubmit={handleSubmit} className="space-y-4">
+
               {/* Full Name */}
               <div>
                 <label htmlFor="fullName" className="block text-sm font-medium text-gray-700 mb-1">
@@ -54,6 +86,7 @@ const ContactSection = () => {
                   required
                 />
               </div>
+
               {/* Email */}
               <div>
                 <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">
@@ -70,6 +103,7 @@ const ContactSection = () => {
                   required
                 />
               </div>
+
               {/* Phone */}
               <div>
                 <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">
@@ -85,6 +119,7 @@ const ContactSection = () => {
                   placeholder="Enter your phone number"
                 />
               </div>
+
               {/* Company */}
               <div>
                 <label htmlFor="company" className="block text-sm font-medium text-gray-700 mb-1">
@@ -100,7 +135,8 @@ const ContactSection = () => {
                   placeholder="Enter your company name"
                 />
               </div>
-              {/* Service of Interest */}
+
+              {/* Service */}
               <div>
                 <label htmlFor="service" className="block text-sm font-medium text-gray-700 mb-1">
                   Service of Interest
@@ -116,9 +152,9 @@ const ContactSection = () => {
                   <option>Web Development</option>
                   <option>Mobile App</option>
                   <option>Consulting</option>
-                  {/* Add more options as needed */}
                 </select>
               </div>
+
               {/* Project Details */}
               <div>
                 <label htmlFor="projectDetails" className="block text-sm font-medium text-gray-700 mb-1">
@@ -136,12 +172,14 @@ const ContactSection = () => {
                 />
                 <p className="text-right text-xs text-gray-500 mt-1">{charCount}/500 characters</p>
               </div>
+
               <button
                 type="submit"
                 className="w-full bg-gray-400 text-white py-3 rounded-lg font-medium hover:bg-gray-500 transition-colors"
               >
                 Submit Inquiry →
               </button>
+
             </form>
           </div>
 
@@ -176,7 +214,7 @@ const ContactSection = () => {
               </div>
               <div>
                 <p className="text-sm font-medium">Call Us</p>
-                <a href="tel:+15559876543" className="text-blue-400 hover:text-blue-300">+1 (555) 987-6543</a>
+                <a href="tel:+15559876543" className="text-blue-400 hover:text-blue-300">+91 8008171053</a>
               </div>
             </div>
             
@@ -190,25 +228,30 @@ const ContactSection = () => {
               </div>
               <div>
                 <p className="text-sm font-medium">Visit Us</p>
-                <p className="text-gray-300">123 Innovation Drive<br />Tech District, CA 94105<br />United States</p>
+                <p className="text-gray-300">Near Hanuman Temple<br />Turangalapalem<br />Yelamanchili <br /> Anakapalle - 530155</p>
               </div>
             </div>
             
             {/* Map */}
-            <div className="relative">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.7392284999997!2d-122.419415684591!3d37.774929779759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fcae704d6e451%3A0x4447504294e1e7f3!2sSan%20Francisco%2C%20CA%2C%20USA!5e0!3m2!1sen!2sus!4v1635780000000"
-                width="100%"
-                height="200"
-                className="rounded-lg"
-                allowFullScreen=""
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-              <button className="absolute top-2 right-2 bg-white text-gray-900 px-2 py-1 rounded text-xs font-medium hover:bg-gray-100">
-                View larger map
-              </button>
-            </div>
+            <div className="relative w-full">
+            <iframe
+              title="Turangalapalem Map"
+              src="https://www.google.com/maps?q=Turangalapalem,+Andhra+Pradesh&output=embed"
+              className="rounded-lg w-full h-[250px] border-0"
+              loading="lazy"
+              allowFullScreen
+            />
+
+            <a
+              href="https://www.google.com/maps?q=Turangalapalem,+Andhra+Pradesh"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute top-2 right-2 bg-white text-gray-900 px-2 py-1 rounded text-xs font-medium shadow hover:bg-gray-100"
+            >
+              View larger map
+            </a>
+          </div>
+
             
             {/* Social Links */}
             <div className="flex space-x-4">

@@ -77,83 +77,83 @@ const CompanyFeatures = () => {
           </div>
 
           {/* Innovation-Driven Approach Card */}
-<div className="bg-gradient-to-br from-purple-500 to-blue-600 text-white rounded-2xl p-6 shadow-lg">
-  <div className="flex items-start space-x-4">
-    <div className="flex-shrink-0">
-      <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
-        <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-        </svg>
-      </div>
-    </div>
-    <div className="flex-1">
-      <h3 className="text-xl font-semibold mb-2">Innovation-Driven Approach</h3>
-      <p className="text-sm opacity-90 mb-4">
-        We leverage cutting-edge technologies and methodologies to deliver solutions that give you a competitive edge in the market.
-      </p>
-      <div className="text-purple-100 font-medium">95% Innovation Rate</div>
-    </div>
-  </div>
-</div>
+        <div className="bg-gradient-to-br from-purple-500 to-blue-600 text-white rounded-2xl p-6 shadow-lg">
+          <div className="flex items-start space-x-4">
+            <div className="flex-shrink-0">
+              <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+            </div>
+            <div className="flex-1">
+              <h3 className="text-xl font-semibold mb-2">Innovation-Driven Approach</h3>
+              <p className="text-sm opacity-90 mb-4">
+                We leverage cutting-edge technologies and methodologies to deliver solutions that give you a competitive edge in the market.
+              </p>
+              <div className="text-purple-100 font-medium">95% Innovation Rate</div>
+            </div>
+          </div>
+        </div>
 
-{/* Proven Track Record Card */}
-<div className="bg-gradient-to-br from-purple-500 to-blue-600 text-white rounded-2xl p-6 shadow-lg">
-  <div className="flex items-start space-x-4">
-    <div className="flex-shrink-0">
-      <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
-        <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-        </svg>
-      </div>
-    </div>
-    <div className="flex-1">
-      <h3 className="text-xl font-semibold mb-2">Proven Track Record</h3>
-      <p className="text-sm opacity-90 mb-4">
-        With over 15 years of experience and 250+ successful projects, we have the expertise to handle complex challenges.
-      </p>
-      <div className="text-purple-100 font-medium">250+ Projects Delivered</div>
-    </div>
-  </div>
-</div>
+        {/* Proven Track Record Card */}
+        <div className="bg-gradient-to-br from-purple-500 to-blue-600 text-white rounded-2xl p-6 shadow-lg">
+          <div className="flex items-start space-x-4">
+            <div className="flex-shrink-0">
+              <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                </svg>
+              </div>
+            </div>
+            <div className="flex-1">
+              <h3 className="text-xl font-semibold mb-2">Proven Track Record</h3>
+              <p className="text-sm opacity-90 mb-4">
+                With over 15 years of experience and 250+ successful projects, we have the expertise to handle complex challenges.
+              </p>
+              <div className="text-purple-100 font-medium">250+ Projects Delivered</div>
+            </div>
+          </div>
+        </div>
 
-{/* Expert Team Card */}
-<div className="bg-gradient-to-br from-purple-500 to-blue-600 text-white rounded-2xl p-6 shadow-lg">
-  <div className="flex items-start space-x-4">
-    <div className="flex-shrink-0">
-      <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
-        <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-        </svg>
-      </div>
-    </div>
-    <div className="flex-1">
-      <h3 className="text-xl font-semibold mb-2">Expert Team</h3>
-      <p className="text-sm opacity-90 mb-4">
-        Our certified professionals bring deep industry knowledge and technical expertise to every project we undertake.
-      </p>
-      <div className="text-purple-100 font-medium">50+ Experts</div>
-    </div>
-  </div>
-</div>
+        {/* Expert Team Card */}
+        <div className="bg-gradient-to-br from-purple-500 to-blue-600 text-white rounded-2xl p-6 shadow-lg">
+          <div className="flex items-start space-x-4">
+            <div className="flex-shrink-0">
+              <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                </svg>
+              </div>
+            </div>
+            <div className="flex-1">
+              <h3 className="text-xl font-semibold mb-2">Expert Team</h3>
+              <p className="text-sm opacity-90 mb-4">
+                Our certified professionals bring deep industry knowledge and technical expertise to every project we undertake.
+              </p>
+              <div className="text-purple-100 font-medium">50+ Experts</div>
+            </div>
+          </div>
+        </div>
         </div>
 
         
         {/* Stats Bar */}
         <div className="bg-gray-900 text-white rounded-xl p-6 flex justify-around items-center mb-16">
           <div className="text-center">
-            <div className="text-3xl font-bold text-purple-400">0+</div>
+            <div className="text-3xl font-bold text-purple-400">5+</div>
             <div className="text-sm opacity-75">Projects Completed</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-bold text-purple-400">0%</div>
+            <div className="text-3xl font-bold text-purple-400">99.9%</div>
             <div className="text-sm opacity-75">Client Satisfaction</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-bold text-purple-400">0+</div>
+            <div className="text-3xl font-bold text-purple-400">7+</div>
             <div className="text-sm opacity-75">Years Experience</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-bold text-purple-400">0+</div>
+            <div className="text-3xl font-bold text-purple-400">100+</div>
             <div className="text-sm opacity-75">Happy Clients</div>
           </div>
         </div>
